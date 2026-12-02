@@ -1,0 +1,7 @@
+stages:
+  - test
+
+ansible-syntax-check:
+  stage: test
+  script:
+    - ansible-playbook -i inventory.ini site.yml --syntax-check
